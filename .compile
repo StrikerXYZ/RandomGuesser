@@ -1,0 +1,25 @@
+# List of source files
+Memory.c
+String.c
+File.c
+MapString.c
+Convert.c
+Console.c
+ConsoleConvertGlue.c
+EntryPoint.c
+PlatformWindows.c
+PlatformLinux.c
+
+# Compiler flags
+FLAGS = 
+	-Wall 
+	-Wextra 
+	-Wno-unused-variable
+	-Wno-unused-parameter
+	-Wno-unused-function
+	-Wno-comment
+	-O2 
+	-g
+
+# Output executable
+OUT = Spark
